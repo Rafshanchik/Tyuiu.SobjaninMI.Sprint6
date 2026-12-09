@@ -1,0 +1,11 @@
+namespace Tyuiu.SobjaninMI.Sprint6.Task4.V17;
+
+internal static class Program
+{
+    [STAThread]
+    private static void Main()
+    {
+        ApplicationConfiguration.Initialize();
+        Application.Run(new FormMain_SMI());
+    }
+}
